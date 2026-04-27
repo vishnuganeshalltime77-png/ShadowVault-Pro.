@@ -1,0 +1,14 @@
+# 🛡️ Security: NEVER upload the actual vault data
+vault.enc
+vault.json
+
+# 🐍 Python environment files
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# 🖥️ IDE specific files
+.idea/
+.vscode/
